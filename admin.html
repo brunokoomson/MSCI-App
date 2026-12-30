@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Church Connect has moved</title></head>
+<body><p>Opening <a href="/Church-Connect/">Church Connect</a>…</p>
+<script>
+const name=location.pathname.split('/').pop();
+const destination=['community.html','admin.html','offline.html'].includes(name)?name:'index.html';
+location.replace('/Church-Connect/'+destination+location.search+location.hash);
+</script></body></html>
